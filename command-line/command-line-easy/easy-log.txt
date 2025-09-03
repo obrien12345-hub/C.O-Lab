@@ -1,0 +1,21 @@
+@obrien12345-hub ➜ /workspaces/C.O-Lab (main) $ pwd
+/workspaces/C.O-Lab
+@obrien12345-hub ➜ /workspaces/C.O-Lab (main) $ ls
+README.md  c-programs  command-line  command-line-easy  shell-scripts
+@obrien12345-hub ➜ /workspaces/C.O-Lab (main) $ mkdir command-line-easy && cd command-line-easy
+mkdir: cannot create directory ‘command-line-easy’: File exists
+@obrien12345-hub ➜ /workspaces/C.O-Lab (main) $ nano hello.txt
+@obrien12345-hub ➜ /workspaces/C.O-Lab (main) $ cat hello.txt
+Hello, Linux!
+@obrien12345-hub ➜ /workspaces/C.O-Lab (main) $ cp hello.txt hello-copy.txt
+cp: cannot stat 'hello.txt': No such file or directory
+@obrien12345-hub ➜ /workspaces/C.O-Lab (main) $ ls
+README.md  c-programs  command-line  command-line-easy  shell-scripts
+@obrien12345-hub ➜ /workspaces/C.O-Lab (main) $ cd command-line-easy
+@obrien12345-hub ➜ /workspaces/C.O-Lab/command-line-easy (main) $ cp hello.txt hello-copy.txt
+@obrien12345-hub ➜ /workspaces/C.O-Lab/command-line-easy (main) $ mv hello-copy.txt ../
+@obrien12345-hub ➜ /workspaces/C.O-Lab/command-line-easy (main) $ rm hello.txt
+@obrien12345-hub ➜ /workspaces/C.O-Lab/command-line-easy (main) $ cat ../hello-copy.txt
+Hello, Linux!
+@obrien12345-hub ➜ /workspaces/C.O-Lab/command-line-easy (main) $ man ls
+@obrien12345-hub ➜ /workspaces/C.O-Lab/command-line-easy (main) $ echo "Test" > test.txt
