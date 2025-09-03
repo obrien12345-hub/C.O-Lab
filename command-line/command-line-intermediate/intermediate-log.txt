@@ -1,0 +1,2 @@
+2
+(*@obrien12345-hub ➜ /workspaces/C.O-Lab/command-line-intermediate (main) $ ls *.txt 2>/dev/null | wc -l >> intermediate-log.txt)
